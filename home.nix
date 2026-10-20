@@ -46,6 +46,7 @@
     awscli2
     podman-compose
     postgresql
+    flyctl
   ];
 
   programs = {
