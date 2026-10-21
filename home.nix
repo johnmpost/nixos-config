@@ -47,6 +47,7 @@
     podman-compose
     postgresql
     flyctl
+    opencode
   ];
 
   programs = {
@@ -350,6 +351,7 @@
       ".mozilla/firefox/john"
       ".cache/mozilla/firefox/john"
       ".local/share/Steam"
+      ".local/share/containers/storage"
     ];
     files = [
       ".bash_history"
