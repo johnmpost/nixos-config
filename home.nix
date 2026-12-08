@@ -356,6 +356,7 @@
     ];
     files = [
       ".bash_history"
+      ".my.cnf"
     ];
   };
 }
