@@ -49,6 +49,7 @@
     flyctl
     opencode
     mysql84
+    stripe-cli
   ];
 
   programs = {
