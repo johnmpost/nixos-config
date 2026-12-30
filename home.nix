@@ -354,6 +354,7 @@
       ".cache/mozilla/firefox/john"
       ".local/share/Steam"
       ".local/share/containers/storage"
+      ".local/share/opencode"
     ];
     files = [
       ".bash_history"
